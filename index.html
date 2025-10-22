@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Panel Design</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+        body{
+            background:#f0f0f3;
+            height: 100vh;
+        }
+        .login_container{
+            height: 600px;
+            width: 400px;
+            box-shadow: rgb(213,210,208) 5px 5px 15px,rgb(255,255,255) -5px -5px 15px;
+            border-radius: 50px;
+            padding: 30px 15px;
+            margin: 50px auto;
+        }
+        .logo{
+            background-image: url(../images/logo.jpg);
+            background-size: cover;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            box-shadow: 0px 0px 2px #ccc, 8px 8px 15px #aaa, -8px -8px 15px #fff;
+            margin: 0 auto;
+        }
+        .logo_title{
+            font-size: 30px;
+            text-align: center;
+            color: #aaa;
+            padding: 15px 0px;
+        }
+        .login_title{
+            font-size: 24px;
+            color: #aaa;
+            text-align: center;
+            padding: 15px 0px;
+        }
+
+        .form_container{
+            padding: 25px 5px 75px 5px;
+        }
+        .form_container input{
+            border: none;
+            background: none;
+            font-size: 20px;
+            padding: 15px 5px;
+        }
+        .email, .password{
+            box-shadow: inset 10px 10px 20px #ccc,-10px -10px 10px #fff;
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-radius: 25px;
+        }
+
+        .login_btn{
+            outline: none;
+            border:none;
+            width: 100%;
+            height: 50px;
+            background:#151515;
+            border-radius:25px;
+            color: #fff;
+            font-size: 24px;
+            box-shadow:2px 2px 4px #aaa, -3px 3px 8px #333;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: all linear .5s;
+        }
+
+        .login_btn:hover{
+            background:#fff;
+            color: #151515;
+        }
+
+        .login_other{
+            text-align: center;
+            padding: 20px 0px;
+        }
+        .login_other a{
+            text-decoration:none;
+            color: #aaa;
+        }
+        .login_other span{
+            color:#333;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="login_container">
+        <div class="logo"><img src="" alt=""></div>
+        <div class="logo_title"> AC CODE</div>
+        <div class="login_title">User Login</div>
+        <div class="form_container">
+            <div class="email">
+                <input type="text" name="email" placeholder="Email id">
+            </div>
+            <div class="password">
+                <input type="password" name="password" placeholder="Password">
+            </div>
+            <button class="login_btn">Login</button>
+            <div class="login_other">
+                <a href="">Forgot Password ? </a><span>OR</span> <a href="">Sign Up</a>
+            </div>
+        </div>
+        
+    </div>
+
+
+    
+</body>
+</html>
